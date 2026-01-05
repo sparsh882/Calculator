@@ -1,0 +1,57 @@
+# 🧮 Calculator App
+
+A simple and responsive calculator built using **HTML, CSS, and JavaScript**.  
+This project helped me understand DOM manipulation, event handling, and basic UI design.
+
+---
+
+## 🚀 Live Demo
+👉 https://YOUR_USERNAME.github.io/calculator/
+
+---
+
+## 📂 GitHub Repository
+👉 https://github.com/YOUR_USERNAME/calculator
+
+---
+
+## ✨ Features
+- ➕ Addition  
+- ➖ Subtraction  
+- ✖️ Multiplication  
+- ➗ Division  
+- 🧹 Clear / Reset functionality  
+- 📱 Responsive design  
+
+---
+
+## 🛠️ Tech Stack
+- **HTML** – Structure  
+- **CSS** – Styling & layout  
+- **JavaScript** – Logic & interactivity  
+
+---
+
+## 📸 Screenshot
+_Add a screenshot of your calculator here_
+
+---
+
+## 📖 What I Learned
+- DOM manipulation in JavaScript  
+- Handling button click events  
+- Writing clean and structured code  
+- Hosting projects using GitHub Pages  
+
+---
+
+## 🔮 Future Improvements
+- Keyboard input support  
+- Dark / Light mode  
+- Calculation history  
+
+---
+
+## 🙌 Author
+**Sparsh Awasthi**  
+Learning Web Development 🚀
